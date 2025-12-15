@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mischa 👋
 
-<!--
-**mischaarmada/mischaarmada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**3 Exits | Product Marketing & Growth | GTM Launch to Acquisition**
 
-Here are some ideas to get you started:
+Started in Angelfire, now helping startups scale. Spent 15+ years at the intersection of product, growth, and community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Experience
+- **Tinder** — Founding launch team member  
+- **Honey** — VP Marketing Growth (acquired by PayPal for $4B)
+- **Kourts** — Head of Marketing, scaled to acquisition
+
+### What I Do
+- **Product-Led Growth & Go-to-Market** — Designing zero-to-one growth engines
+- **SaaS, AI, Marketplaces** — B2B launches through acquisition
+- **Growth + Culture** — Building community-driven products that scale
+- **Brand + Narrative** — Positioning that moves mountains
+
+### Currently Learning
+- Web development (HTML, CSS, JavaScript)
+- Building in public and exploring what’s next
+
+### Let’s Connect
+- 🔗 [LinkedIn](https://www.linkedin.com/in/mischaarmada)
+- 🌐 [Portfolio](https://www.mischarmada.com/)
+- 📍 Los Angeles, CA
+
+---
+
+*"somewhere between the beach and the boardroom"*
