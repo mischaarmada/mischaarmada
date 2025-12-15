@@ -1,29 +1,11 @@
-# Hi, I'm Mischa 👋
+# Hi, I'm Mischa ✨
 
-**3 Exits | Product Marketing & Growth | GTM Launch to Acquisition**
+I'm a growth and product marketing leader with 15+ years scaling some of the most ambitious startups and platforms. From launching Tinder to growing Honey (acquired by PayPal for $4B) to building the go-to-market engine at Kourts, I've spent my career at the intersection of product, growth, and community. I specialize in designing zero-to-one growth engines for community-driven products, building brand narrative that moves mountains, and translating user insight into repeatable growth loops.
 
-Started in Angelfire, now helping startups scale. Spent 15+ years at the intersection of product, growth, and community.
+Now, I'm shifting gears and learning to code—exploring what it means to build on the product side and understand the technical landscape from the inside out. I'm particularly interested in how AI-native tools can simplify complex workflows, and I'm playing with web development while building in public.
 
-### Featured Experience
-- **Tinder** — Founding launch team member  
-- **Honey** — VP Marketing Growth (acquired by PayPal for $4B)
-- **Kourts** — Head of Marketing, scaled to acquisition
+💼 [linkedin.com/in/mischaarmada](https://linkedin.com/in/mischaarmada)
 
-### What I Do
-- **Product-Led Growth & Go-to-Market** — Designing zero-to-one growth engines
-- **SaaS, AI, Marketplaces** — B2B launches through acquisition
-- **Growth + Culture** — Building community-driven products that scale
-- **Brand + Narrative** — Positioning that moves mountains
+💖 [mischarmada.com](https://www.mischarmada.com/)
 
-### Currently Learning
-- Web development (HTML, CSS, JavaScript)
-- Building in public and exploring what’s next
-
-### Let’s Connect
-- 🔗 [LinkedIn](https://www.linkedin.com/in/mischaarmada)
-- 🌐 [Portfolio](https://www.mischarmada.com/)
-- 📍 Los Angeles, CA
-
----
-
-*"somewhere between the beach and the boardroom"*
+📍 Los Angeles, CA
