@@ -1,8 +1,6 @@
 ## Hi, I'm Mischa ✨
 
-I'm a growth and product marketing leader with 15+ years scaling some of the most ambitious startups and platforms. From launching Tinder to growing Honey (acquired by PayPal for $4B) to building the go-to-market engine at Kourts, I've spent my career at the intersection of product, growth, and community. I specialize in designing zero-to-one growth engines for community-driven products, building brand narrative that moves mountains, and translating user insight into repeatable growth loops.
-
-Learning AI/ML through baptism by fire, and building something new inspired by my travels and my dogs. 
+I'm a traveler, angeleno, and multidisciplinary + growth with 15+ years building, scaling, and guiding Fortune 500 brands and distinguished startups; From Dominos to being part of the original team that launched Tinder. Went from Angelfire to AI, 2 Chains to Langchain, having fun learning along the way.
 
 💼 [linkedin.com/in/mischaarmada](https://linkedin.com/in/mischaarmada)
 
